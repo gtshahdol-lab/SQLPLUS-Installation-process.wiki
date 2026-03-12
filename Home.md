@@ -12,6 +12,7 @@ after press inter you will get this screen
 
 <img width="1046" height="558" alt="image" src="https://github.com/user-attachments/assets/611c3422-6401-4a32-80a7-cfa0adc733a7" />
 this screen are apper for two data base file 1. prod: and 2. prods: 
+
 ##Step 2
 ps -ef | grep pmon - 
 1️⃣ ps -ef क्या है?
@@ -30,6 +31,13 @@ failed user processes को cleanup करता है
 resources free करता है
 database instance को manage करने में मदद करता है
 <img width="1030" height="503" alt="image" src="https://github.com/user-attachments/assets/f1eb7d43-a860-4a5c-8ba0-c3d18b3cfdbf" />
+STEP 3 
+. oraenv -
+1️⃣ . oraenv क्या है?
+यह command Oracle database का environment set करने के लिए इस्तेमाल होती है।
+जब server में multiple Oracle databases होते हैं, तब यह command सही ORACLE_HOME और ORACLE_SID सेट करती है।
+<img width="1005" height="525" alt="image" src="https://github.com/user-attachments/assets/019a372c-3bfc-45cc-87d4-ca88fddccc93" />
+
 
 
 

@@ -58,7 +58,16 @@ jobs
 <img width="941" height="198" alt="image" src="https://github.com/user-attachments/assets/81662ed6-e629-4712-9043-466406d72c2d" />
 after inter password -oracle and you will get sql> terminal 
 <img width="938" height="197" alt="image" src="https://github.com/user-attachments/assets/255a7223-d5d0-429a-aad7-c9ce0284cad6" />
-
+STEP 5
+# select * from tab;
+select * from tab; एक Oracle SQL query है जिसका उपयोग current user/schema की सभी tables देखने के लिए किया जाता है।
+1️⃣ select क्या है?
+SELECT का उपयोग database से data निकालने (retrieve करने) के लिए होता है।
+2️⃣ * का मतलब
+* का मतलब सभी columns।
+3️⃣ tab क्या है?
+TAB Oracle में एक system view है जो current user की tables की list दिखाती है।
+<img width="934" height="112" alt="image" src="https://github.com/user-attachments/assets/0c447242-7186-4139-b95d-b84eb417b8ed" />
 
 
 

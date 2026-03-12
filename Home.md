@@ -42,6 +42,18 @@ STEP 3
 PROD = Production
 यह वह environment होता है जहाँ real users और real data के साथ system चलता है।
 <img width="1037" height="291" alt="image" src="https://github.com/user-attachments/assets/9355cadc-1d3e-4f88-8338-51529b8dfa0c" />
+sqlplus hr --------------
+1️⃣ sqlplus क्या है?
+SQL*Plus Oracle का command line tool है जिससे:
+Database से connect करते हैं
+SQL queries चलाते हैं
+Database manage करते हैं
+2️⃣ hr क्या है?
+hr Oracle का एक sample user/schema होता है।
+HR schema में example tables होती हैं जैसे:
+employees
+departments
+jobs
 
 
 

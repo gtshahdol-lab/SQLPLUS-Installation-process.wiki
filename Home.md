@@ -86,6 +86,13 @@ desc employees Oracle SQL*Plus command है, जिसका उपयोग e
 desc = describe
 यह command किसी table या object की structure दिखाती है।
 <img width="875" height="379" alt="image" src="https://github.com/user-attachments/assets/db2997a5-9cbc-45a1-8e32-fb7b2602adf4" />
+# Retrieve the first and last names of all employees.
+SCRIPT IS ---
+select first_name,last_name from employees;
+
+<img width="640" height="488" alt="image" src="https://github.com/user-attachments/assets/43ba8fd9-a2df-41f2-8ec9-0f39de3469ed" />
+
+
 
 
 

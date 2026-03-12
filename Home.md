@@ -79,6 +79,13 @@ col = COLUMN
 tname table name column है जो आमतौर पर इस query में आता है:
 <img width="663" height="423" alt="image" src="https://github.com/user-attachments/assets/d3c0cc81-26d6-4aac-8e55-af47d68c4e63" />
 
+# desc employees
+
+desc employees Oracle SQL*Plus command है, जिसका उपयोग employees table की structure (columns की जानकारी) देखने के लिए किया जाता है।
+1️⃣ desc क्या है?
+desc = describe
+यह command किसी table या object की structure दिखाती है।
+
 
 
 

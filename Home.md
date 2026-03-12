@@ -56,6 +56,9 @@ employees
 departments
 jobs
 <img width="941" height="198" alt="image" src="https://github.com/user-attachments/assets/81662ed6-e629-4712-9043-466406d72c2d" />
+after inter password -oracle
+<img width="938" height="197" alt="image" src="https://github.com/user-attachments/assets/255a7223-d5d0-429a-aad7-c9ce0284cad6" />
+
 
 
 

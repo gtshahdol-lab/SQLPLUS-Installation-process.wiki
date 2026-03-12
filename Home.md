@@ -101,9 +101,24 @@ Query क्या करेगी
 
 # Show all employees whose salary greater then 4000 or less then 14000
 
+Explanation
+
+SELECT * → सभी columns दिखाएगा
+
+FROM employees → employees table से data लेगा
+
+WHERE → condition लगाने के लिए
+
+salary > 4000 OR salary < 14000 →
+
+salary 4000 से ज्यादा या
+
+salary 14000 से कम
+
 Select * from employees where salary < 4000 or salary > 140000;
 
 <img width="1080" height="404" alt="image" src="https://github.com/user-attachments/assets/d859e91d-f337-4efd-aa31-f94427c29ec7" />
+
 
 
 

@@ -120,6 +120,21 @@ Select * from employees where salary < 4000 or salary > 140000;
 <img width="1080" height="404" alt="image" src="https://github.com/user-attachments/assets/d859e91d-f337-4efd-aa31-f94427c29ec7" />
 
 
+select * from employees where salary > 5000;
+Explanation
+
+SELECT * → सभी columns दिखाएगा
+
+FROM employees → employees table से data लेगा
+
+WHERE salary > 5000 → सिर्फ वही employees दिखेंगे जिनकी salary 5000 से ज्यादा है
+
+
+
+<img width="1297" height="503" alt="image" src="https://github.com/user-attachments/assets/f5cd0f86-c75d-4751-907e-9316de5f66a0" />
+
+
+
 
 
 

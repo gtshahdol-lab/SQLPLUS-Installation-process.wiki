@@ -37,6 +37,12 @@ STEP 3
 यह command Oracle database का environment set करने के लिए इस्तेमाल होती है।
 जब server में multiple Oracle databases होते हैं, तब यह command सही ORACLE_HOME और ORACLE_SID सेट करती है।
 <img width="1005" height="525" alt="image" src="https://github.com/user-attachments/assets/019a372c-3bfc-45cc-87d4-ca88fddccc93" />
+? prod
+1️⃣ PROD क्या है?
+PROD = Production
+यह वह environment होता है जहाँ real users और real data के साथ system चलता है।
+<img width="1037" height="291" alt="image" src="https://github.com/user-attachments/assets/9355cadc-1d3e-4f88-8338-51529b8dfa0c" />
+
 
 
 

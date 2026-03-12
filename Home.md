@@ -129,9 +129,8 @@ FROM employees → employees table से data लेगा
 
 WHERE salary > 5000 → सिर्फ वही employees दिखेंगे जिनकी salary 5000 से ज्यादा है
 
-
-
 <img width="1297" height="503" alt="image" src="https://github.com/user-attachments/assets/f5cd0f86-c75d-4751-907e-9316de5f66a0" />
+
 
 
 

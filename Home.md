@@ -131,6 +131,17 @@ WHERE salary > 5000 → सिर्फ वही employees दिखेंग�
 
 <img width="1297" height="503" alt="image" src="https://github.com/user-attachments/assets/f5cd0f86-c75d-4751-907e-9316de5f66a0" />
 
+# SELECT * FROM employees WHERE department_id = 90;
+Explanation
+
+SELECT * → सभी columns दिखाएगा
+
+FROM employees → employees table से data लेगा
+
+WHERE department_id = 90 → सिर्फ वही employees जिनका department 90 है
+<img width="1311" height="309" alt="image" src="https://github.com/user-attachments/assets/ac1114e2-f6c3-4973-950b-3776699c23b7" />
+
+
 
 
 

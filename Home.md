@@ -12,7 +12,7 @@ after press inter you will get this screen
 
 <img width="1046" height="558" alt="image" src="https://github.com/user-attachments/assets/611c3422-6401-4a32-80a7-cfa0adc733a7" />
 this screen are apper for two data base file 1. prod: and 2. prods: 
-#Step 2
+##Step 2
 ps -ef | grep pmon - 
 1️⃣ ps -ef क्या है?
 ps = process status

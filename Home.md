@@ -69,6 +69,16 @@ SELECT का उपयोग database से data निकालने (retrie
 TAB Oracle में एक system view है जो current user की tables की list दिखाती है।
 <img width="934" height="112" alt="image" src="https://github.com/user-attachments/assets/0c447242-7186-4139-b95d-b84eb417b8ed" />
 <img width="1061" height="548" alt="image" src="https://github.com/user-attachments/assets/e1194854-1f58-42d5-bec6-a043f75ecb26" />
+# col tname for a20
+col tname for a20 SQL*Plus formatting command है, जिसका उपयोग output को format करने के लिए किया जाता है।
+1️⃣ col क्या है?
+col = COLUMN
+यह command SQL*Plus में column की display width सेट करने के लिए उपयोग होती है।
+2️⃣ tname क्या है?
+tname table name column है जो आमतौर पर इस query में आता है:
+<img width="663" height="423" alt="image" src="https://github.com/user-attachments/assets/d3c0cc81-26d6-4aac-8e55-af47d68c4e63" />
+
+
 
 
 

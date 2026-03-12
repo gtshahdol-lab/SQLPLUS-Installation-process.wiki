@@ -90,6 +90,12 @@ desc = describe
 SCRIPT IS ---
 select first_name,last_name from employees;
 
+# इसका मतलब
+SELECT → database से data निकालने के लिए
+first_name, last_name → ये दो columns select किए जा रहे हैं
+FROM employees → data employees table से लिया जाएगा
+Query क्या करेगी
+यह query employees table से सभी employees का first name और last name दिखाएगी।
 <img width="640" height="488" alt="image" src="https://github.com/user-attachments/assets/43ba8fd9-a2df-41f2-8ec9-0f39de3469ed" />
 
 

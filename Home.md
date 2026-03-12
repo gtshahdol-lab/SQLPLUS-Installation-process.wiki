@@ -1,20 +1,36 @@
 #STEP 1
-CAT /etc/oratab - this is linux command can be used /etc/oratab file for seeing matter what matter are hear
-CAT- this is Linux Command see a file containt .please see below 
-
+CAT /etc/oratab - 
+1️⃣ cat क्या है?
+cat का मतलब concatenate होता है।
+इसका उपयोग किसी file का content (अंदर का text) स्क्रीन पर दिखाने के लिए किया जाता है।
+2️⃣ /etc/oratab क्या है?
+/etc/oratab एक configuration file होती है जिसमें Oracle databases और उनके Oracle Home path की जानकारी रहती है।
+3️⃣ cat /etc/oratab क्या करता है?
+यह command /etc/oratab file को पढ़कर उसका पूरा content terminal पर दिखा देता है।
 <img width="1028" height="511" alt="image" src="https://github.com/user-attachments/assets/5954da5b-bbab-4d9d-add7-126ec6e8a841" />
 after press inter you will get this screen
 
 <img width="1046" height="558" alt="image" src="https://github.com/user-attachments/assets/611c3422-6401-4a32-80a7-cfa0adc733a7" />
 this screen are apper for two data base file 1. prod: and 2. prods: 
 #Step 2
-ps -ef | grep pmon - this command used for process status and search pmon word 
-like ps -ef- is a running list of all system process 
-grep - it means search command for search pmon word from output 
--e - it means see all process
--f - its means see a full format below command windows are 
-
+ps -ef | grep pmon - 
+1️⃣ ps -ef क्या है?
+ps = process status
+-e = system के सभी processes दिखाना
+-f = full format में जानकारी दिखाना (PID, user, time आदि)
+👉 मतलब: ps -ef चलाने पर system में चल रहे सभी processes की list दिखती है।
+2️⃣ grep pmon क्या है?
+grep का उपयोग search/filter करने के लिए होता है।
+यहाँ pmon keyword search किया जा रहा है।
+👉 मतलब: सिर्फ वही process दिखेंगे जिनमें pmon लिखा होगा।
+3️⃣ PMON क्या है?
+PMON = Process Monitor
+यह Oracle का background process होता है जो:
+failed user processes को cleanup करता है
+resources free करता है
+database instance को manage करने में मदद करता है
 <img width="1030" height="503" alt="image" src="https://github.com/user-attachments/assets/f1eb7d43-a860-4a5c-8ba0-c3d18b3cfdbf" />
+
 
 
 

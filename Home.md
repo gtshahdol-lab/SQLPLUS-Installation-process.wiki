@@ -70,6 +70,7 @@ TAB Oracle में एक system view है जो current user की tables
 <img width="934" height="112" alt="image" src="https://github.com/user-attachments/assets/0c447242-7186-4139-b95d-b84eb417b8ed" />
 <img width="1061" height="548" alt="image" src="https://github.com/user-attachments/assets/e1194854-1f58-42d5-bec6-a043f75ecb26" />
 # col tname for a20
+
 col tname for a20 SQL*Plus formatting command है, जिसका उपयोग output को format करने के लिए किया जाता है।
 1️⃣ col क्या है?
 col = COLUMN

@@ -141,6 +141,11 @@ FROM employees → employees table से data लेगा
 WHERE department_id = 90 → सिर्फ वही employees जिनका department 90 है
 <img width="1311" height="309" alt="image" src="https://github.com/user-attachments/assets/ac1114e2-f6c3-4973-950b-3776699c23b7" />
 
+# SELECT * FROM employees WHERE job_id = 'man';
+
+<img width="697" height="125" alt="image" src="https://github.com/user-attachments/assets/f93b2084-1142-4c2c-88b5-a6bee096a224" />
+
+
 
 
 

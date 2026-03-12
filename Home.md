@@ -68,6 +68,8 @@ SELECT का उपयोग database से data निकालने (retrie
 3️⃣ tab क्या है?
 TAB Oracle में एक system view है जो current user की tables की list दिखाती है।
 <img width="934" height="112" alt="image" src="https://github.com/user-attachments/assets/0c447242-7186-4139-b95d-b84eb417b8ed" />
+<img width="1061" height="548" alt="image" src="https://github.com/user-attachments/assets/e1194854-1f58-42d5-bec6-a043f75ecb26" />
+
 
 
 

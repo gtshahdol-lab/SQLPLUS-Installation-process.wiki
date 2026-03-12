@@ -98,6 +98,7 @@ Query क्या करेगी
 यह query employees table से सभी employees का first name और last name दिखाएगी।
 
 <img width="640" height="488" alt="image" src="https://github.com/user-attachments/assets/43ba8fd9-a2df-41f2-8ec9-0f39de3469ed" />
+
 # Show all employees whose salary greater then 4000 or less then 14000
 
 Select * from employees where salary < 4000 or salary > 140000;

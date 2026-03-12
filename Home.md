@@ -85,6 +85,8 @@ desc employees Oracle SQL*Plus command है, जिसका उपयोग e
 1️⃣ desc क्या है?
 desc = describe
 यह command किसी table या object की structure दिखाती है।
+<img width="875" height="379" alt="image" src="https://github.com/user-attachments/assets/db2997a5-9cbc-45a1-8e32-fb7b2602adf4" />
+
 
 
 

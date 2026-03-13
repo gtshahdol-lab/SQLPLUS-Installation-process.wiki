@@ -146,6 +146,9 @@ WHERE department_id = 90 → सिर्फ वही employees जिनका
 <img width="697" height="125" alt="image" src="https://github.com/user-attachments/assets/f93b2084-1142-4c2c-88b5-a6bee096a224" />
  
 STEP 
+
+# List employees without department
+
 # SELECT employee_id, first_name, last_name FROM employees WHERE department_id IS NULL;
 
 SELECT → कौन-कौन से columns दिखाने हैं

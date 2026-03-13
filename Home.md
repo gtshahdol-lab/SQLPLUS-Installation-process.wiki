@@ -144,6 +144,17 @@ WHERE department_id = 90 → सिर्फ वही employees जिनका
 # SELECT * FROM employees WHERE job_id = 'man';
 
 <img width="697" height="125" alt="image" src="https://github.com/user-attachments/assets/f93b2084-1142-4c2c-88b5-a6bee096a224" />
+ 
+STEP 
+# SELECT employee_id, first_name, last_name FROM employees WHERE department_id IS NULL;
+
+SELECT → कौन-कौन से columns दिखाने हैं
+FROM employees → employees table से data लेना है
+WHERE department_id IS NULL → केवल वे employees जिनका department नहीं है
+👉 IS NULL इसलिए use करते हैं क्योंकि SQL में NULL को = से compare नहीं किया जाता।
+
+<img width="1017" height="174" alt="image" src="https://github.com/user-attachments/assets/2951dc76-d051-42db-ba02-6846f23e9a74" />
+
 
 
 

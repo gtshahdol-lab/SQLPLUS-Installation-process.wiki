@@ -172,6 +172,21 @@ WHERE commission_pct IS NOT NULL
 
 <img width="1033" height="507" alt="image" src="https://github.com/user-attachments/assets/dd2eab9b-7f9e-4c96-828b-6ba09f228899" />
 
+# 10. Get employees without a manager.
+
+SELECT employee_id, first_name, last_name FROM employees WHERE manager_id IS NULL;
+
+SELECT employee_id, first_name, last_name
+→ ये columns result में दिखेंगे।
+FROM employees
+→ data employees table से लिया जाएगा।
+WHERE manager_id IS NULL
+→ केवल वही employees दिखेंगे जिनका manager assign नहीं है।
+⚠️ SQL में NULL को check करने के लिए IS NULL use करते हैं।
+
+<img width="1055" height="208" alt="image" src="https://github.com/user-attachments/assets/6b410ec3-d3db-43d9-92eb-7efb5fef4d7e" />
+
+
 
 
 

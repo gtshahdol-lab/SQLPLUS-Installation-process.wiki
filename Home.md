@@ -158,7 +158,19 @@ WHERE department_id IS NULL → केवल वे employees जिनका de
 
 <img width="1017" height="174" alt="image" src="https://github.com/user-attachments/assets/2951dc76-d051-42db-ba02-6846f23e9a74" />
 
+#  9. Question: Show employees with a commission percentage.
 
+SELECT employee_id, first_name, last_name, commission_pct FROM employees WHERE commission_pct IS NOT NULL;
+
+SELECT employee_id, first_name, last_name, commission_pct
+→ ये columns result में दिखेंगे।
+FROM employees
+→ data employees table से लिया जाएगा।
+WHERE commission_pct IS NOT NULL
+→ केवल वही employees दिखेंगे जिनको commission मिलता है।
+⚠️ SQL में NULL को compare करने के लिए IS NOT NULL use करते हैं, != NULL नहीं।
+
+<img width="1033" height="507" alt="image" src="https://github.com/user-attachments/assets/dd2eab9b-7f9e-4c96-828b-6ba09f228899" />
 
 
 

@@ -186,6 +186,17 @@ WHERE manager_id IS NULL
 
 <img width="1055" height="208" alt="image" src="https://github.com/user-attachments/assets/6b410ec3-d3db-43d9-92eb-7efb5fef4d7e" />
 
+11.  # Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total Salary = Salary +HRA-PF.
+
+यह एक SQL क्वेरी का सवाल है जिसमें आपको employee का नाम, salary, PF (10%), HRA (12%) और total salary निकालनी है।
+मान लेते हैं कि आपकी table का नाम employees है और उसमें columns हैं: First_name , Salary 
+SQL Query:
+
+select first_name, salary, salary * 0.10 as PF, salary * 0.12 as HRA, salary + (salary * 0.12) - (salary * 0.10) as TOTAL_SALARY from employees;
+
+<img width="1648" height="752" alt="image" src="https://github.com/user-attachments/assets/aa516ef6-af81-4b6b-a809-d38096f7e0bb" />
+
+
 
 
 

@@ -262,6 +262,11 @@ SELECT first_name,department_id from  employees WHERE department_id = 50;
 
 <img width="834" height="334" alt="image" src="https://github.com/user-attachments/assets/44bbef72-7ac0-425a-a5cb-ce27e4f92203" />
 
+#  List employees with first names starting with 'A'.
+
+<img width="837" height="240" alt="image" src="https://github.com/user-attachments/assets/9235cf8f-2c6f-4380-8edd-889cde0a0c98" />
+
+
 
 
 

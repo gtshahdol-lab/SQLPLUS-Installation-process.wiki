@@ -254,7 +254,8 @@ SELECT job_id FROM employees;
 आपको employees table में से उन employees को ढूंढना है जो department 50 में काम करते हैं।
 
 ✅ SQL Query:
-SELECT * FROM employees WHERE department_id = 50;
+
+SELECT first_name,department_id from  employees WHERE department_id = 50;
 
 🔹 WHERE department_id = 50
 यह condition लगाता है कि सिर्फ वही employees दिखें जिनका department_id 50 है।

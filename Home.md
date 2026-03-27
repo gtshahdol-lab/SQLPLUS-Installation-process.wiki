@@ -190,11 +190,36 @@ WHERE manager_id IS NULL
 
 यह एक SQL क्वेरी का सवाल है जिसमें आपको employee का नाम, salary, PF (10%), HRA (12%) और total salary निकालनी है।
 मान लेते हैं कि आपकी table का नाम employees है और उसमें columns हैं: First_name , Salary 
+
+name, salary
+
+यह employee का नाम और उसकी basic salary दिखाता है।
+
+2. salary * 0.10 AS PF
+PF (Provident Fund) = salary का 10%
+AS PF का मतलब है इस column का नाम PF रखना
+
+👉 उदाहरण:
+अगर salary = 10000
+तो PF = 10000 × 0.10 = 1000
+
+3. salary * 0.12 AS HRA
+HRA (House Rent Allowance) = salary का 12%
+
+👉 उदाहरण:
+HRA = 10000 × 0.12 = 1200
+
+4. salary + (salary * 0.12) - (salary * 0.10) AS Total_Salary
+Total Salary = Salary + HRA − PF
+
 SQL Query:
 
 select first_name, salary, salary * 0.10 as PF, salary * 0.12 as HRA, salary + (salary * 0.12) - (salary * 0.10) as TOTAL_SALARY from employees;
 
 <img width="1648" height="752" alt="image" src="https://github.com/user-attachments/assets/aa516ef6-af81-4b6b-a809-d38096f7e0bb" />
+
+#  Select the employees whose last name start with ‘L’.
+
 
 
 

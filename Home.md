@@ -290,6 +290,11 @@ employee department 80 में होना चाहिए
 
 <img width="1182" height="191" alt="image" src="https://github.com/user-attachments/assets/802ab0b0-2eea-4918-905e-278bdda3145e" />
 
+##  Show the full name (first + last name) of each employee.
+
+<img width="542" height="207" alt="image" src="https://github.com/user-attachments/assets/3d7aa09a-1f88-4acd-b2b8-1454c553ac63" />
+
+
 
 
 

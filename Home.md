@@ -266,6 +266,31 @@ SELECT first_name,department_id from  employees WHERE department_id = 50;
 
 <img width="837" height="240" alt="image" src="https://github.com/user-attachments/assets/9235cf8f-2c6f-4380-8edd-889cde0a0c98" />
 
+#  Display employees having First Name start with ‘P’ and working in department 80.
+
+आपको ऐसे employees दिखाने हैं जिनका:
+
+First Name ‘P’ से शुरू होता हो
+और department 80 में काम करते हों
+✅ SQL Query:
+
+SELECT first_name FROM employees WHERE first_name LIKE 'P%' AND department_id = 80;
+
+🔹 first_name LIKE 'P%'
+इसका मतलब है कि employee का first name P से शुरू होना चाहिए
+
+% का मतलब है आगे कुछ भी हो सकता है
+🔹 department_id = 80
+
+employee department 80 में होना चाहिए
+
+🔹 AND
+
+दोनों conditions एक साथ सही होनी चाहिए
+
+<img width="1182" height="191" alt="image" src="https://github.com/user-attachments/assets/802ab0b0-2eea-4918-905e-278bdda3145e" />
+
+
 
 
 

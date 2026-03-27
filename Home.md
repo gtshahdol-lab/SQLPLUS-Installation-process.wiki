@@ -235,6 +235,20 @@ L → नाम का पहला अक्षर L होना चाहि�
 <img width="930" height="260" alt="image" src="https://github.com/user-attachments/assets/f92fdfac-fa26-41a4-baf9-3256c23a7d86" />
 
 
+#  Select job IDs from employees table.
+
+आपको employees table से सिर्फ job IDs निकालनी हैं।
+
+SQL Query:
+
+SELECT job_id FROM employees;
+
+📘 हिंदी में समझाएं:
+🔹 SELECT job_id
+यह column बताता है कि employee का job क्या है (जैसे: Manager, Clerk, Developer आदि)
+🔹 FROM employees
+यह बताता है कि data किस table से लेना है
+<img width="319" height="534" alt="image" src="https://github.com/user-attachments/assets/938b195c-9685-44a4-aedd-7b76f042d05f" />
 
 
 

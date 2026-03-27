@@ -243,7 +243,6 @@ SQL Query:
 
 SELECT job_id FROM employees;
 
-📘 हिंदी में समझाएं:
 🔹 SELECT job_id
 यह column बताता है कि employee का job क्या है (जैसे: Manager, Clerk, Developer आदि)
 🔹 FROM employees

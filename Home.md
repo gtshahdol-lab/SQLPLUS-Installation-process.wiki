@@ -249,6 +249,19 @@ SELECT job_id FROM employees;
 यह बताता है कि data किस table से लेना है
 <img width="319" height="534" alt="image" src="https://github.com/user-attachments/assets/938b195c-9685-44a4-aedd-7b76f042d05f" />
 
+#  Find the employees in department 50.
+
+आपको employees table में से उन employees को ढूंढना है जो department 50 में काम करते हैं।
+
+✅ SQL Query:
+SELECT * FROM employees WHERE department_id = 50;
+
+🔹 WHERE department_id = 50
+यह condition लगाता है कि सिर्फ वही employees दिखें जिनका department_id 50 है।
+
+<img width="834" height="334" alt="image" src="https://github.com/user-attachments/assets/44bbef72-7ac0-425a-a5cb-ce27e4f92203" />
+
+
 
 
 

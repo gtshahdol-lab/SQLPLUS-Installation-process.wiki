@@ -292,6 +292,8 @@ employee department 80 में होना चाहिए
 
 ##  Show the full name (first + last name) of each employee.
 
+select first_name,last_name from employees;
+
 <img width="542" height="207" alt="image" src="https://github.com/user-attachments/assets/3d7aa09a-1f88-4acd-b2b8-1454c553ac63" />
 
 

@@ -221,6 +221,20 @@ select first_name, salary, salary * 0.10 as PF, salary * 0.12 as HRA, salary + (
 #  Select the employees whose last name start with ‘L’.
 
 
+आपको उन employees को select करना है जिनका last name 'L' से शुरू होता है। इसके लिए SQL में LIKE operator का उपयोग किया जाता है।
+
+✅ SQL Query:
+
+    SELECT Last_name, salary FROM employees WHERE last_name LIKE 'L%';
+
+
+🔹 LIKE 'L%' का मतलब:
+L → नाम का पहला अक्षर L होना चाहिए
+% → उसके बाद कुछ भी (कोई भी अक्षर, कितने भी)
+
+<img width="930" height="260" alt="image" src="https://github.com/user-attachments/assets/f92fdfac-fa26-41a4-baf9-3256c23a7d86" />
+
+
 
 
 
